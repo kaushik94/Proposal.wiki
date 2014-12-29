@@ -38,6 +38,14 @@ Finitely presented groups are created as quotient groups of Free groups.
 >>> print G
 Free Group on generators: a b c
 ```
+** Representing Finitely Presented Groups **
+```
+>>> from Group import FreeGroup, FinitelyPresentedGroup
+>>> F = FreeGroup(['a', 'b', 'c'])
+>>> a, b, c = F.generators()
+>>> print F/ [a**2/b, c**3]
+Finitely presented Group on : < a b c | a**2/b c**3 >
+```
 ** properties of a finitely presented group **
 * is_finite
 * is_abelian
