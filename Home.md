@@ -26,21 +26,15 @@ Traceback (most recent call last):
     raise NotImplementedError()
 NotImplementedError
 ```
-Properties of the Group class
+**Properties of the Group class**
 * is_finite
 * is_abelian
 * is_multiplicative
 * order
-* elements
-* relations
-
-Functions on Group
-* is_Group
+* category
 
 ### Finitely presented groups:
-First free groups have to be implemented:
 Every finite group can be represented as a finitely presented group.
 Representing finitely represented group:
-Creating FRG
 Finitely presented groups are created as quotient groups of Free groups.
 f = FG(“a”, “b”)
