@@ -27,14 +27,20 @@ Traceback (most recent call last):
     raise NotImplementedError()
 NotImplementedError
 ```
-**Properties of the Group class**
+### Finitely presented groups:
+Every finite group can be represented as a finitely presented group.
+Representing finitely represented group:
+Finitely presented groups are created as quotient groups of Free groups.
+** Representing Free Groups: **
+```
+>>> from Group import FreeGroup
+>>> G = FreeGroup(['a', 'b', 'c'])
+>>> print G
+Free Group on generators: a b c
+```
+** properties of a finitely presented group **
 * is_finite
 * is_abelian
 * is_multiplicative
 * order
 * category
-
-### Finitely presented groups:
-Every finite group can be represented as a finitely presented group.
-Representing finitely represented group:
-Finitely presented groups are created as quotient groups of Free groups.
