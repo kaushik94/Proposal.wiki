@@ -6,14 +6,15 @@ I would start of by creating a generic Group object which might be inherited by 
 
 # **IMPLEMENTATION**
 **note: the context of implementation is strictly specific to finite groups. Infinite groups(though a few of them hard-coded) are not supported.**
-A generic group class from where other complex group structures can subclass from eg, `FreeGroup`, `Galios group`, `Lie Groups` etc. 
-Properties of a Group
-is_abelian
-is_finite
-is_multiplicative
-order
-quotient
-...
+
+A generic group class from where other complex group structures can subclass from eg, `FreeGroup`, `Galios group`, `Lie Groups` etc.
+ 
+Properties of the Group class
+* is_finite
+* is_multiplicative
+* order
+* elements
+* relations
 Functions on Group
 is_Group
 
