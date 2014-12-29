@@ -12,7 +12,7 @@ Even Though theoretically groups subclass `magmas` and `semi-groups`( as done in
 A generic group class from where other complex group structures can subclass from eg, `FreeGroup`, `Galios group`, `Lie Groups`, `Mathieu groups` etc.
 An abstract representation or declaration is possible like for example:
 
-** representation of a group class **
+**representation of a group class**
 
 ```
 >>> from Group import Group, AbelianGroup
@@ -34,14 +34,14 @@ Every finite group can be represented as a finitely presented group.
 Representing finitely represented group:
 Finitely presented groups are created as quotient groups of Free groups.
 
-** Representing Free Groups: **
+**Representing Free Groups:**
 ```
 >>> from Group import FreeGroup
 >>> G = FreeGroup(['a', 'b', 'c'])
 >>> print G
 Free Group on generators: a b c
 ```
-** Representing Finitely Presented Groups **
+**Representing Finitely Presented Groups**
 ```
 >>> from Group import FreeGroup, FinitelyPresentedGroup
 >>> F = FreeGroup(['a', 'b', 'c'])
@@ -49,7 +49,7 @@ Free Group on generators: a b c
 >>> print F/ [a**2/b, c**3]
 Finitely presented Group on : < a b c | a**2/b c**3 >
 ```
-** properties of a finitely presented group **
+**properties of a finitely presented group**
 * is_finite
 * is_abelian
 * is_multiplicative
