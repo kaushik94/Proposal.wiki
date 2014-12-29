@@ -7,8 +7,9 @@ Some amount of work regarding permutation groups has been done already but we do
 **note: the context of implementation is strictly specific to finite groups. Infinite groups(though a few of them hard-coded) are not supported.**
 
 Even Though theoretically groups subclass `magmas` and `semi-groups`( as done in GAP ), I would like to ignore this structure and present groups as the basic objects for abstract algebra since these are the most commonly used.
-A generic group class from where other complex group structures can subclass from eg, `FreeGroup`, `Galios group`, `Lie Groups`, `Mathieu groups` etc.
 
+### **Group class **
+A generic group class from where other complex group structures can subclass from eg, `FreeGroup`, `Galios group`, `Lie Groups`, `Mathieu groups` etc.
 An abstract representation or declaration is possible like for example:
 ```
 >>> from Group import Group, AbelianGroup
@@ -25,17 +26,18 @@ Traceback (most recent call last):
     raise NotImplementedError()
 NotImplementedError
 ```
-
 Properties of the Group class
 * is_finite
+* is_abelian
 * is_multiplicative
 * order
 * elements
 * relations
-Functions on Group
-is_Group
 
-## Finitely presented groups:
+Functions on Group
+* is_Group
+
+### Finitely presented groups:
 First free groups have to be implemented:
 Every finite group can be represented as a finitely presented group.
 Representing finitely represented group:
