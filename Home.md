@@ -6,19 +6,6 @@ I would start of by creating a generic Group object which might be inherited by 
 
 **IMPLEMENTATION**
 
-Finitely presented groups:
-properties of FP groups
-functions on FP groups - homomorphisms and isomorphisms
-algorithms on FP groups
-
-First free groups have to be implemented:
-how do you generate a free group ? group generators ??
-
-The cyclic group is defined but only for permutation moreover its not a class. These kinds of groups should subclass from Finitely represented groups
-
-Galios Group - polys
-CayleyGraph representations for the existing groups
-General Linear Group - Matrices
 
 Properties of a Group
 is_abelian
@@ -30,6 +17,8 @@ quotient
 Functions on Group
 is_Group
 
+## Finitely presented groups:
+First free groups have to be implemented:
 Every finite group can be represented as a finitely presented group.
 Representing finitely represented group:
 Creating FRG
