@@ -6,9 +6,26 @@ Some amount of work regarding permutation groups has been done already but we do
 ## **IMPLEMENTATION**
 **note: the context of implementation is strictly specific to finite groups. Infinite groups(though a few of them hard-coded) are not supported.**
 
-I would start of by creating a generic Group object which might be inherited by the already existing groups(including permutation groups) in sympy retaining their functionality. Even Though theoretically groups subclass magmas and semi-groups(as done in GAP.), I would like to ignore this structure and present groups as the basic objects for abstract algebra since these are the most commonly used.
-A generic group class from where other complex group structures can subclass from eg, `FreeGroup`, `Galios group`, `Lie Groups` etc.
- 
+Even Though theoretically groups subclass `magmas` and `semi-groups`( as done in GAP ), I would like to ignore this structure and present groups as the basic objects for abstract algebra since these are the most commonly used.
+A generic group class from where other complex group structures can subclass from eg, `FreeGroup`, `Galios group`, `Lie Groups`, `Mathieu groups` etc.
+
+An abstract representation or declaration is possible like for example:
+```
+>>> from Group import Group, AbelianGroup
+>>> g = Group()
+>>> g
+<Group.Group instance at 0x7fee2e1583f8>
+>>> a = AbelianGroup()
+>>> a.is_abelian
+True
+>>> a.is_finite
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "Group.py", line 11, in is_finite
+    raise NotImplementedError()
+NotImplementedError
+```
+
 Properties of the Group class
 * is_finite
 * is_multiplicative
