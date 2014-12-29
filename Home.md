@@ -1,4 +1,5 @@
 **### IDEA**
+
 As the concept of abstract algebra and group theory is very diverse, I would like to turn my focus to implementing some of the basic and core functionalities during the summers. The idea is to be able to represent finite and finitely presented groups in sympy so that these can be inherited by more complex group objects that I(or someone else) might implement after the summers. 
 Some amount of work regarding permutation groups has been done already but we do not have a proper way to represent a group.
 I would start of by creating a generic Group object which might be inherited by the already existing groups(including permutation groups) in sympy retaining their functionality. Even Though theoretically groups subclass magmas and semi-groups(as done in GAP.), I would like to ignore this structure and present groups as the basic objects for abstract algebra since these are the most commonly used.
