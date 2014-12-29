@@ -8,7 +8,7 @@ Some amount of work regarding permutation groups has been done already but we do
 
 Even Though theoretically groups subclass `magmas` and `semi-groups`( as done in GAP ), I would like to ignore this structure and present groups as the basic objects for abstract algebra since these are the most commonly used.
 
-### **Group class **
+### Group class
 A generic group class from where other complex group structures can subclass from eg, `FreeGroup`, `Galios group`, `Lie Groups`, `Mathieu groups` etc.
 An abstract representation or declaration is possible like for example:
 ```
