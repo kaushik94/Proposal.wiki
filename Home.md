@@ -11,7 +11,9 @@ Even Though theoretically groups subclass `magmas` and `semi-groups`( as done in
 ### Group class
 A generic group class from where other complex group structures can subclass from eg, `FreeGroup`, `Galios group`, `Lie Groups`, `Mathieu groups` etc.
 An abstract representation or declaration is possible like for example:
+
 ** representation of a group class **
+
 ```
 >>> from Group import Group, AbelianGroup
 >>> g = Group()
@@ -31,6 +33,7 @@ NotImplementedError
 Every finite group can be represented as a finitely presented group.
 Representing finitely represented group:
 Finitely presented groups are created as quotient groups of Free groups.
+
 ** Representing Free Groups: **
 ```
 >>> from Group import FreeGroup
