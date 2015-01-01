@@ -35,6 +35,15 @@ Representing finitely represented group:
 Finitely presented groups are created as quotient groups of Free groups.
 
 **Representing Free Groups:**
+A free group is can be constructed from group elements or by specifying the number of elements in the group.
+Like for example:
+```
+>>> from Group import FreeGroup
+>>> G = FreeGroup(3)
+>>> print G
+Free Group on generators: e0, e1, e2, e3 ...
+```
+Or alternatively by passing a list of names of group elements like for example:
 ```
 >>> from Group import FreeGroup
 >>> G = FreeGroup(['a', 'b', 'c'])
