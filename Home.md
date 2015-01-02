@@ -9,10 +9,9 @@ Some amount of work regarding permutation groups has been done already but we do
 Even Though theoretically groups subclass `magmas` and `semi-groups`( as done in GAP ), I would like to ignore this structure and present groups as the basic objects(Group objects are constructed from group elements which would work like symbols with assumptions in sympy currently) for abstract algebra since these are the most commonly used.
 
 ### Group class
-A generic group class from where other complex group structures can subclass from eg, `FreeGroup`, `Galios group`, `Lie Groups`, `Mathieu groups` etc. A generic Group element class which works behind the scenes and inherits from sympy `Symbol`
-An abstract representation or declaration is possible like for example:
-
-**representation of a group class**
+* A generic group class from where other complex group structures can subclass from eg, `FreeGroup`, `Galios group`, `Lie Groups`, `Mathieu groups` etc. 
+* A generic Group element class which works behind the scenes and inherits from sympy `Symbol`.
+* An abstract representation or declaration should be possible like for example:
 
 ```
 >>> from Group import Group, AbelianGroup
@@ -41,7 +40,7 @@ Like for example:
 >>> from Group import FreeGroup
 >>> G = FreeGroup(3)
 >>> print G
-Free Group on generators: e0, e1, e2, e3 ...
+Free Group on generators: e0, e1, e2.
 ```
 Or alternatively by passing a list of names of group elements like for example:
 ```
