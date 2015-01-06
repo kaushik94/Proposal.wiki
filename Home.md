@@ -70,8 +70,16 @@ Finitely presented Group on : < a b c | a**2/b c**3 >
 The Quotient group of this Free Group when divided by the relations is the finite group with elements `a, b, c` holding relation `a**2=b` and `c**3=e`.
 
 **properties of a finitely presented group**
+* Generators
+* Relations
 * is_finite
 * is_abelian
 * is_multiplicative
 * order
 * category
+* Tietze Transformations
+* Coset Enumeration
+* cayley_table
+
+**Functions of a finitely presented Group**
+* direct_product
