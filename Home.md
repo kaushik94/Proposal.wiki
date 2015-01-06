@@ -66,6 +66,7 @@ Here `a, b, c` are the names of `group elements` given by us. They will be sub-c
 >>> a, b, c = F.generators()
 >>> print F/ [a**2/b, c**3]
 Finitely presented Group on : < a b c | a**2/b c**3 >
+The Quotient group of this Free Group when divided by the relations is the finite group with elements `a, b, c` holding relation `a**2=b` and `c**3=e`.
 ```
 **properties of a finitely presented group**
 * is_finite
