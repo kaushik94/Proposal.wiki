@@ -40,7 +40,7 @@ NotImplementedError
 Every finite group can be represented as a finitely presented group.Finitely presented groups are created as quotient groups of Free groups.
 
 **Representing Free Groups:**
-A free group is can be constructed from group elements or by specifying the number of elements in the group.
+A free group is can be constructed from group elements or by specifying the number of generators to the group.
 Like for example:
 ```
 >>> from Group import FreeGroup
@@ -48,7 +48,7 @@ Like for example:
 >>> print G
 Free Group on generators: e0, e1, e2.
 ```
-Or alternatively by passing a list of names of group elements like for example:
+Or alternatively by passing a list of names of group generators like for example:
 ```
 >>> from Group import FreeGroup
 >>> G = FreeGroup(['a', 'b', 'c'])
