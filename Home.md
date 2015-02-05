@@ -79,7 +79,26 @@ This representation is already followed for `Rings` and `Modules` in `sympy.poly
 * category
 * cayley_table
 
-**Functions of a finitely presented Group**
+**Functions on a finitely presented Group**
+Any finitely presented group should also be re presentable as a Permutation group.
+```
+# A continuation of the above free group `F`
+>>> F
+``` 
+
+**Improvements to the current PermGroup class**
+The current Permutation Group class is robust enough but there are a few potential but basic improvements that could be done. For example :
+* [Word Problem](http://en.wikipedia.org/wiki/Word_problem_for_groups) for permutation:
+```
+>>> G = PermutationGroup([ Permutation(1, 2, 3)(4, 5), Permutation(3, 4)])
+>>> a = G.generators[0]
+>>> b = G.generators[0]
+>>> h = a^2*b*a
+>>> h.word_problem([a, b])
+(1,2,3)(4,5)^2*(3,4)^-1*(1,2,3)(4,5)
+```
+I admit this is not an easy task to do as most of the word-problems are unsolvable. But GAP implements a pretty good engine for word solving, we could use wrappers for that and later go about implementing algorithms by taking GAP as the benchmark. But its in the scope of a later improvement, just that it would be great to see this kind of function in sympy.
+
 * direct_product
 * Tietze Transformations
 * Coset Enumeration
