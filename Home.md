@@ -76,7 +76,7 @@ PermutationGroup([
     Permutation(0, 2)(1, 3),
     Permutation(0, 3)(1, 2)])
 ```
-This can have a Presentation like:
+If we could implement a presentation for groups in sympy, it would be something like:
 ```
 >>> G.asPresentation
 Dihedral group of order n = 2 on : < e0, e1 | e0**n, e1**2, (e0*e1)**2 >
