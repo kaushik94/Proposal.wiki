@@ -1,4 +1,10 @@
-## **Finitely presented groups in Sympy**
+# **GSoC 2015 : Finitely presented groups in Sympy**
+
+## About me
+
+## coding skills
+
+## About Project
 
 In mathematics, one method of defining a group is by a presentation. One specifies a set S of generators so that every element of the group can be written as a product of powers of some of these generators, and a set R of relations among those generators. We then say G has presentation:
 
@@ -104,4 +110,11 @@ Every implementation to be done needs two essential things:
 * Being able to represent the functionality. Which I feel needs to be improved in the current AGCA module as well.
 
 To be more clear for example, in the current AGCA module:
+
+## Timeline
+
+## Patch requirement and other contribution
+
+## References
+
  
