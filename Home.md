@@ -100,9 +100,11 @@ This representation is already followed for `Rings` and `Modules` in `sympy.poly
 ### Functions and algorithms
 **Functions of a group**
 * Morphisms
+homomorphisms
+* Coset Enumeration
+word problems, semi-solvable functions like isFinite etc. 
 * Direct_product
 * Tietze Transformations
-* Coset Enumeration
 
 Every implementation to be done needs two essential things:
 * Defining algorithms to implement that particular functionality
