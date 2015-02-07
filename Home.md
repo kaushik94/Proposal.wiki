@@ -22,7 +22,7 @@ Some amount of work regarding permutation groups has been done already but we do
 
 Even Though theoretically groups subclass `magmas` and `semi-groups`( as done in GAP ), I would like to ignore this structure and present groups as the basic objects(Group objects are constructed from group elements which would work like symbols with assumptions in sympy currently) for abstract algebra since these are the most commonly used.
 
-### Group class
+### Methods and classes
 * A generic group class from where other complex group structures can subclass from eg, `FreeGroup`, `Galios group`, `Lie Groups`, `Mathieu groups` etc. 
 * A generic Group element class which works behind the scenes and inherits from sympy `Symbol`.
 * An abstract representation or declaration should be possible like for example:
@@ -42,10 +42,9 @@ Traceback (most recent call last):
     raise NotImplementedError()
 NotImplementedError
 ```
-### Finitely presented groups:
+### Representation:
 Every finite group can be represented as a finitely presented group.Finitely presented groups are created as quotient groups of Free groups.
 
-**Representing Free Groups:**
 A free group is can be constructed from group elements or by specifying the number of generators to the group.
 Like for example:
 ```
@@ -63,7 +62,6 @@ Free Group on generators: a b c
 ```
 Here `a, b, c` are the names of `group elements` given by us. They will be sub-classed from sympy Symbol.
 
-**Representing Finitely Presented Groups**
 ```
 >>> from Group import FreeGroup, FinitelyPresentedGroup
 >>> F = FreeGroup(['a', 'b', 'c'])
@@ -99,6 +97,7 @@ This representation is already followed for `Rings` and `Modules` in `sympy.poly
 * category
 * cayley_table
 
+### Functions and algorithms
 **Functions of a finitely presented Group**
 * Morphisms
 * Direct_product
