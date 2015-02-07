@@ -111,6 +111,8 @@ Every implementation to be done needs two essential things:
 To be more clear for example, in the current AGCA module:
 
 ## Timeline
+**community bonding**
+**coding period**
 * week 1(May 25 - June 1):
 * week 2(June 1 - June 8):
 * week 3(June 8 - June 15):
@@ -121,6 +123,7 @@ To be more clear for example, in the current AGCA module:
 * week 8(July 23 - July 30):
 * week 9(July 30 - Aug 6):
 * week 10(Aug 6 - Aug 23):
+**Off season**
 
 ## Why Me
 
