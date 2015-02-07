@@ -98,7 +98,7 @@ This representation is already followed for `Rings` and `Modules` in `sympy.poly
 * cayley_table
 
 ### Functions and algorithms
-**Functions of a finitely presented Group**
+**Functions of a group**
 * Morphisms
 * Direct_product
 * Tietze Transformations
@@ -111,9 +111,20 @@ Every implementation to be done needs two essential things:
 To be more clear for example, in the current AGCA module:
 
 ## Timeline
+* week 1(May 25 - June 1):
+* week 2(June 1 - June 8):
+* week 3(June 8 - June 15):
+* week 4(June 15 - June 22):
+* week 5(June 22 - June 29):
+* week 6(June 29 - July 6):
+* week 7(July 6 - July 23):
+* week 8(July 23 - July 30):
+* week 9(July 30 - Aug 6):
+* week 10(Aug 6 - Aug 23):
 
 ## Patch requirement and other contribution
 
 ## References
+[1] Derek F. Holt, Bettina Eick, Bettina, Eamonn A. O'Brien, "Handbook of computational group theory", Discrete Mathematics and its Applications (Boca Raton). Chapman & Hall/CRC, Boca Raton, FL, 2005. ISBN 1-58488-372-3
 
  
