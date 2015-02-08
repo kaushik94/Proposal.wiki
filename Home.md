@@ -2,9 +2,9 @@
 
 ## About me
 
-    **Name**            : Kaushik Varanasi
-    **Github Handle**   : kaushik94
-    **E-mail**          : kaushik.varanasi1@gmail.com
+    Name            : Kaushik Varanasi
+    Github Handle   : kaushik94
+    E-mail          : kaushik.varanasi1@gmail.com
 
 ## Coding skills
 
