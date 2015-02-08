@@ -22,7 +22,7 @@ As the concept of abstract algebra and group theory is very diverse, I would lik
 Some amount of work regarding permutation groups has been done already but we do not have a proper way to represent a group.
 
 ## **Implementation**
-**note: the context of implementation is strictly specific to finite groups. Infinite groups(though a few of them hard-coded) are not supported.**
+**The context of implementation is strictly specific to finite groups. Infinite groups(though a few of them hard-coded) are not supported.**
 
 Even Though theoretically groups subclass `magmas` and `semi-groups`( as done in GAP ), I would like to ignore this structure and present groups as the basic objects(Group objects are constructed from group elements which would work like symbols with assumptions in sympy currently) for abstract algebra since these are the most commonly used.
 
