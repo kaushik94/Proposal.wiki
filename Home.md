@@ -90,8 +90,13 @@ PermutationGroup([
 ```
 If we could implement a presentation for groups in sympy, it would be something like:
 ```
->>> G.asPresentation
+>>> G.isFpGroup()
+False
+>>> P = G.asPresentation
+>>> P
 Dihedral group of order n = 2 on : < e0, e1 | e0**n, e1**2, (e0*e1)**2 >
+>>> P.isFpGroup()
+True
 ```
 This representation is already followed for `Rings` and `Modules` in `sympy.polys` AGCA section.
 
