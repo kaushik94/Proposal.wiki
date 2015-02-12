@@ -1,4 +1,3 @@
-# **GSoC 2015 : Finitely presented groups in Sympy**
 
 ## About me
 
