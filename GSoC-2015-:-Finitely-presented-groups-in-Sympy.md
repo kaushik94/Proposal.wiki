@@ -30,7 +30,7 @@ Some amount of work regarding permutation groups has been done already but we do
 
 One of the best software around for this purpose is GAP which is written in C. So most of the implementation and representation and the underlying algorithms are in the lines of GAP.
 
-## **Implementation**
+## **Implementation(The WHAT part)**
 **The context of implementation is strictly specific to finite groups. Infinite groups(though a few of them hard-coded) are not supported.**
 
 Even Though theoretically groups subclass `magmas` and `semi-groups`( as done in GAP ), I would like to ignore this structure and present groups as the basic objects(Group objects are constructed from group elements which would work like symbols with assumptions in sympy currently) for abstract algebra since these are the most commonly used. Later the hierarchy can be built up when required.
