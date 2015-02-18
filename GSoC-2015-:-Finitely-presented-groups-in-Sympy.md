@@ -25,10 +25,11 @@ For the past 3 years I have been competitive programming and implemented few pro
 
 ## **Idea**
 
-As the concept of abstract algebra and group theory is very diverse, I would like to turn my focus to implementing some of the basic and core functionality during the summers. The idea is to be able to represent finite and finitely presented groups in sympy so that these can be inherited by more complex group objects that I(or someone else) might implement after the summers. 
-Some amount of work regarding permutation groups has been done already but we do not have a proper way to represent a group.
+As the concept of abstract algebra and group theory is very diverse, I would like to turn my focus to implementing some of the basic and core functionality during the summers. Motivation to this idea cam from this discussion in the mailing list : https://groups.google.com/forum/?fromgroups=#!topic/sympy/xH18C-g-ySQ. The idea is to be able to represent finite and finitely presented groups in sympy so that these can be inherited by more complex group objects that I(or someone else) might implement after the summers.
+While i was looking at the ideas page, I noticed that there were several attempts(like https://github.com/sympy/sympy/wiki/GSoC-2012-Application-Aleksandar-Makelov:-Group-theory, and https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory ) made before in this direction. As a result some amount of work regarding permutation groups has been done already but we do not have a proper way to represent a group. And also some work regarding polynomial rings and module theory has been done in AGCA section which also follows the representation that I had in mind.
 
 One of the best software around for this purpose is GAP which is written in C. So most of the implementation and representation and the underlying algorithms are in the lines of GAP.
+
 
 ## **Implementation( The WHAT part )**
 **The context of implementation is strictly specific to finite groups. Infinite groups(though a few of them hard-coded) are not supported.**
@@ -135,19 +136,20 @@ Category of finite abelian groups
   [  2,  1 ] ]
 ```
 
+
 ### Functions
 **Functions of a group**
-* Morphisms:
-homomorphisms
-* Coset Enumeration:
+* Coset Enumeration: character tables and coset representation,
 word problems, semi-solvable functions like isFinite, order etc. 
 * Direct_products
 * Tietze Transformations
-* basic : Conjugacy class, subgroups, cosets, actions and stabilizers.
-* very ambitious : group cohomology.
+* basic : Conjugacy class, subgroups, cosets.
+* very ambitious : group homomorphisms and cohomology.
 
 ### Algorithms ( The HOW part ):
-Most of the ways in which I would be implementing the above functionality are in the lines of a book that I am currently reading " Handbook of computational Group theory ". For reference purposes I would be using " Advanced modern Algebra " by Rottman.
+Most of the ways in which I would be implementing the above functionality are in the lines of a book that I am currently reading " Handbook of computational Group theory ". For theoretic reference purposes I would be using " Advanced modern Algebra " by Rottman.
+
+The core of implementation revolves around coset enumeration and coset tables.
 
 ## Timeline
 **community bonding**
@@ -166,12 +168,16 @@ Most of the ways in which I would be implementing the above functionality are in
 
 **Off season**
 
-## Why Me
-
 ## Patch requirement and other contribution
 
 ## References
 [1] Derek F. Holt, Bettina Eick, Bettina, Eamonn A. O'Brien, "Handbook of computational group theory", Discrete Mathematics and its Applications (Boca Raton). Chapman & Hall/CRC, Boca Raton, FL, 2005. ISBN 1-58488-372-3
 
 [2] Joseph J. Rotman, "Advanced Modern Algebra". Prentice Hall, 2002. IBSN 0-13-087868-5
+
+[3] http://en.wikipedia.org/wiki/Presentation_of_a_group
+
+[4] https://github.com/sympy/sympy/wiki/GSoC-2012-Application-Aleksandar-Makelov:-Group-theory
+
+[5] https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory
  
