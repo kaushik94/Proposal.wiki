@@ -170,6 +170,10 @@ The core of implementation revolves around coset enumeration and coset tables.
 
 ## Patch requirement and other contribution
 
+(merged) #8661
+(unmerged) #8930 - still under review
+(closed) #8929 - closed since the bug was already fixed in the recent version.
+
 ## References
 [1] Derek F. Holt, Bettina Eick, Bettina, Eamonn A. O'Brien, "Handbook of computational group theory", Discrete Mathematics and its Applications (Boca Raton). Chapman & Hall/CRC, Boca Raton, FL, 2005. ISBN 1-58488-372-3
 
