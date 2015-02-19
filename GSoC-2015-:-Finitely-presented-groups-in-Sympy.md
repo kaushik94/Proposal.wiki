@@ -20,7 +20,7 @@ Informally, G has the above presentation if it is the "freest group" generated b
 
 I code on a Fedora 19, with gedit as my text editor and python 2.7.X as my primary language. Its simple and clean.
 Though the focus of my university is on C and Java, I self taught myself python(from "learn python the hard way") and it has been my primary programming language since 2 years. I like it because its almost as simple as writing pseudo-code and I need not worry about pointers and seg-faults.
-For the past 3 years I have been competitive programming and implemented few projects in python like [training a naive-bayes classifier through grid computing](https://github.com/kaushik94/GridComputing), and a [website](https://musicshacks-alpha.herokuapp.com/) of mine which got funding from the university. It helps you know the people around you who like the same music as you do. 
+For the past 3 years I have been competitive programming and implemented few projects in python like [training a naive-bayes classifier through grid computing](https://github.com/kaushik94/GridComputing). 
 
 
 ## **Idea**
