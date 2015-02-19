@@ -45,7 +45,7 @@ These classes can be used in any group theory module that might be constructed.
 
 **Project Specific**
 
-* FpGroup : which super-classes .....  
+* FpGroup : which super-classes all(most of) the finitely presented group objects like ...  
 
 ### Representation:
 
