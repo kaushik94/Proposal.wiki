@@ -19,8 +19,10 @@ Informally, G has the above presentation if it is the "freest group" generated b
 ## Coding skills
 
 I code on a Fedora 19, with gedit as my text editor and python 2.7.X as my primary language. Its simple and clean.
+
 Though the focus of my university is on C and Java, I self taught myself python(from "learn python the hard way") and it has been my primary programming language since 2 years. I like it because its almost as simple as writing pseudo-code and I need not worry about pointers and seg-faults.
-For the past 3 years I have been competitive programming and implemented few projects in python like [training a naive-bayes classifier through grid computing](https://github.com/kaushik94/GridComputing). 
+
+For the past 3 years I have been competitive programming( take a look at my [codechef profile](http://www.codechef.com/users/chefkaushik94)). I have implemented a few toy projects in python during my free time like [training a naive-bayes classifier through grid computing](https://github.com/kaushik94/GridComputing). 
 
 
 ## **Idea**
