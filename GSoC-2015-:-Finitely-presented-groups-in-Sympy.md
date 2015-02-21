@@ -115,9 +115,7 @@ True
 
 **properties of a finitely presented group**
 * Boolean Properties: is_finite, abelian, cyclic, polyhedral, symmetric, alternating, trivial, multiplicative, additive, etc.
-* Generators
-* Relations
-* size
+* Generators, Relations, size.
 * category :
 We should be able to print out the category of an abstract group.
 ```
@@ -135,12 +133,8 @@ Category of finite abelian groups
 [ [  1,  2 ],
   [  2,  1 ] ]
 ```
-
-
-### Functions
-**Functions of a group**
-* Coset Enumeration: character tables and coset representation,
-word problems, semi-solvable functions like isFinite, order etc. 
+* Coset Enumeration: character tables and coset representation for
+word problems and semi-solvable functions like isFinite, order etc. 
 * Deliverables : Direct_products, Tietze Transformations.
 * basic : Conjugacy class, subgroups, cosets.
 * ambitious : group homomorphisms.
