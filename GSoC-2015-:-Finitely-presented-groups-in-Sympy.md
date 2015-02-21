@@ -141,10 +141,10 @@ Category of finite abelian groups
 **Functions of a group**
 * Coset Enumeration: character tables and coset representation,
 word problems, semi-solvable functions like isFinite, order etc. 
-* Direct_products
-* Tietze Transformations
+* Deliverables : Direct_products, Tietze Transformations.
 * basic : Conjugacy class, subgroups, cosets.
-* very ambitious : group homomorphisms and cohomology.
+* ambitious : group homomorphisms.
+* very ambitious : cohomology.
 
 ### Algorithms ( The HOW part ):
 Most of the ways in which I would be implementing the above functionality are in the lines of a book that I am currently reading " Handbook of computational Group theory ". For theoretic reference purposes I would be using " Advanced modern Algebra " by Rottman.
@@ -153,6 +153,11 @@ The core of implementation revolves around coset enumeration and coset tables.
 
 ## Timeline
 **community bonding**
+
+* Research more on the subject and complete as much of the handbook as possible, take a look into sim's book of computational group theory etc.
+* Try to play around with the sympy code and fix as many bugs as possible, get my previous PRs merged.
+* see how much of my toy implementations can fit in. Get familiar with classes that I have to subclass from eg `sympy symbol` etc.
+* see how much of the existing code I can reuse like eg `sympy.polys` like as @asmuer said
 
 **coding period**
 * week 1(May 25 - June 1):
