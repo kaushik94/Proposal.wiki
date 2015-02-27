@@ -135,10 +135,15 @@ Category of finite abelian groups
 [ [  1,  2 ],
   [  2,  1 ] ]
 ```
-* Coset Enumeration: character tables and coset representation for
+* Deliverables:
+
+1. Coset Enumeration: character tables and coset representation for
 word problems and semi-solvable functions like isFinite, order etc. 
-* Deliverables : Direct_products, Tietze Transformations.
-* basic : Conjugacy class, subgroups, cosets.
+
+2. Direct_products, Tietze Transformations.
+
+3. basic : Conjugacy class, subgroups, cosets.
+
 * ambitious : group homomorphisms.
 * very ambitious : cohomology.
 
