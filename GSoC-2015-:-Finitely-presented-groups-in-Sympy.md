@@ -147,7 +147,6 @@ word problems and semi-solvable functions like isFinite, order etc.
 * ambitious : group homomorphisms.
 * very ambitious : cohomology.
 
-### Algorithms ( The HOW part ):
 Most of the ways in which I would be implementing the above functionality are in the lines of a book that I am currently reading " Handbook of computational Group theory ". For theoretic reference purposes I would be using " Advanced modern Algebra " by Rottman.
 
 The core of implementation revolves around coset enumeration and coset tables.
@@ -162,6 +161,7 @@ The core of implementation revolves around coset enumeration and coset tables.
 
 **coding period**
 * week 1(May 25 - June 1):
+Prepare the structure for all the classes to be implemented abstractly. Includes Group class, FpGroup, GroupElement, CosetTable and all their properties as unimplemented methods and then PR.
 * week 2(June 1 - June 8):
 * week 3(June 8 - June 15):
 * week 4(June 15 - June 22):
@@ -173,12 +173,15 @@ The core of implementation revolves around coset enumeration and coset tables.
 * week 10(Aug 6 - Aug 23):
 
 **Off season**
+If all the above things go fine and accordingly, I would focus more on group homomorphisms. 
 
 ## Patch requirement and other contribution
 
-(merged) #8661
-(unmerged) #8930 - still under review
-(closed) #8929 - closed since the bug was already fixed in the recent version.
+(merged) [#8661](https://github.com/sympy/sympy/pull/8661)
+
+(unmerged) [#8930](https://github.com/sympy/sympy/pull/8930) - still under review
+
+(closed) [#8929](https://github.com/sympy/sympy/pull/8929) - closed since the bug was already fixed in the recent version.
 
 ## References
 [1] Derek F. Holt, Bettina Eick, Bettina, Eamonn A. O'Brien, "Handbook of computational group theory", Discrete Mathematics and its Applications (Boca Raton). Chapman & Hall/CRC, Boca Raton, FL, 2005. ISBN 1-58488-372-3
