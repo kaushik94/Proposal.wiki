@@ -138,14 +138,11 @@ Category of finite abelian groups
 * Deliverables:
 
 1. Coset Enumeration: character tables and coset representation for
-word problems and semi-solvable functions like isFinite, order etc. 
-
+word problems and semi-solvable functions like isFinite, order etc.
 2. Direct_products, Tietze Transformations.
-
 3. basic : Conjugacy class, subgroups, cosets.
-
-* ambitious : group homomorphisms.
-* very ambitious : cohomology.
+4. ambitious : group homomorphisms.
+5. very ambitious : cohomology.
 
 Most of the ways in which I would be implementing the above functionality are in the lines of a book that I am currently reading " Handbook of computational Group theory ". For theoretic reference purposes I would be using " Advanced modern Algebra " by Rottman.
 
