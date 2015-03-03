@@ -139,8 +139,8 @@ Category of finite abelian groups
 
 1. Coset Enumeration: character tables and coset representation for
 word problems and semi-solvable functions like isFinite, order etc.
-2. Direct_products, Tietze Transformations.
-3. basic : Conjugacy class, subgroups, cosets.
+2. Algorithms for subgroups and properties :  isSubgroup, normalSubgroup, subgroup search, subgroup intersection etc.
+2. Direct_products, Tietze Transformations, Conjugacy class
 4. ambitious : group homomorphisms.
 5. very ambitious : cohomology.
 
@@ -159,8 +159,8 @@ The core of implementation revolves around coset enumeration and coset tables.
 **coding period**
 * week 1(May 25 - June 1):
 Prepare the structure for all the classes to be implemented abstractly. Includes Group class, FpGroup, GroupElement, CosetTable and all their properties as unimplemented methods and then PR.
-* week 2(June 1 - June 8):
-* week 3(June 8 - June 15):
+* week 2 & 3 (June 1 - June 15):
+A basic/naive implementation of the tod-coxter algorithm, constructing the character tables and coset enumeration. This can be done easily using lists. The handbook has a few algorithms related to this. Try testing it out on small methods like finding all the subgroups up to size n, powers and orders of group elements and PR.
 * week 4(June 15 - June 22):
 * week 5(June 22 - June 29):
 * week 6(June 29 - July 6):
