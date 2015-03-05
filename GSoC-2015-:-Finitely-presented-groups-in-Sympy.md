@@ -160,9 +160,9 @@ The core of implementation revolves around coset enumeration and coset tables.
 * week 1(May 25 - June 1):
 Prepare the structure for all the classes to be implemented abstractly. Includes Group class, FpGroup, GroupElement, CosetTable and all their properties as unimplemented methods and then PR.
 * week 2 & 3 (June 1 - June 15):
-A basic/naive implementation of the tod-coxter algorithm, constructing the character tables and coset enumeration. This can be done easily using lists. The handbook has a few algorithms related to this. Try testing it out on small methods like finding all the subgroups up to size n, powers and orders of group elements and PR.
-* week 4(June 15 - June 22):
-* week 5(June 22 - June 29):
+A basic/naive implementation of the tod-coxter algorithm. Given a presentation of a group G by generators and relations and a subgroup H of G, the algorithm enumerates the cosets of H on G and describes the permutation representation of G on the space of the cosets. The problem of finding orders etc is just the special case when H = {1}. This can be done easily using lists( But might take forever even for some trivial group, simply its not that effecient). The handbook has a few basic algorithms related to this. Try testing it out on "relatively" small groups with methods like finding all the subgroups up to size n, powers and orders of group elements and PR. We can construct these subgroups by constructing all valid standardized cosets of G upto n.
+* week 4 & 5 (June 15 - June 29):
+The above implementation is quite naive and a lot of optimization is needed to make it work for little larger groups. After doing a bit of research, I found out about the concept of scherier graphs and the HDL algorithm. Take a look at [this paper](http://www.math.cornell.edu/~kbrown/6310/toddcox.pdf).
 * week 6(June 29 - July 6):
 * week 7(July 6 - July 23):
 * week 8(July 23 - July 30):
@@ -170,7 +170,7 @@ A basic/naive implementation of the tod-coxter algorithm, constructing the chara
 * week 10(Aug 6 - Aug 23):
 
 **Off season**
-If all the above things go fine and accordingly, I would focus more on group homomorphisms. 
+If all the above things go fine and accordingly, I would focus on making an interactive todd-coxter implementation which lets you control what kind of strategies to use at every step as described in the paper. This is already done in GAP and its great for learning purposes, but it isn't a trivial task.  
 
 ## Patch requirement and other contribution
 
@@ -190,4 +190,6 @@ If all the above things go fine and accordingly, I would focus more on group hom
 [4] https://github.com/sympy/sympy/wiki/GSoC-2012-Application-Aleksandar-Makelov:-Group-theory
 
 [5] https://github.com/sympy/sympy/wiki/GSoC-2012-Report-Aleksandar-Makelov:-Computational-Group-Theory
+
+[6] http://www.math.cornell.edu/~kbrown/6310/toddcox.pdf
  
