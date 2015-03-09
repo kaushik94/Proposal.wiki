@@ -7,6 +7,7 @@ TARDIS is a Monte Carlo radiative-transfer spectral synthesis code for 1D models
 
 ## why it needs to be done
 ## How it will be done
+### Implementation
 ### Timeline
 
 
