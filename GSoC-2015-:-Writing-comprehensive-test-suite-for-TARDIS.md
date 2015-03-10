@@ -18,13 +18,17 @@ issues #249, #187, #166, #155, #195, #235, #213, #246, #187
 
 **coding period**
 * week 1(May 25 - June 1):
-* week 2 & 3 (June 1 - June 15):
-* week 4 & 5 (June 15 - June 29):
-* week 6(June 29 - July 6):
-* week 7(July 6 - July 23):
-* week 8(July 23 - July 30):
-* week 9(July 30 - Aug 6):
-* week 10(Aug 6 - Aug 23):
+* week 2(June 2 - June 9):
+* week 3(June 10 - June 17):
+* week 4(June 18 - June 25):
+* week 6(June 26 - July 3):
+* week 7(July 4 - July 11):
+* week 8(July 12 - July 19):
+* week 9(July 20 - July 27):
+* week 10(July 27 - Aug 4):
+* week 11(Aug 5 - Aug 12):
+* week 12(Aug 13 - Aug 20):
+* week 13(Aug 21 - Aug 28):
 
 **Off season**
 
